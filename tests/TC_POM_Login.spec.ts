@@ -15,5 +15,5 @@ test('TC_POM-Login', async ({ page }) => {
 // await VerifyPage.verifyTitle("SureshIT");
  await LogoutPage.logout();
  //await CommonFun.waitstmt();
-
+console.log("Login flow completed")
 });
