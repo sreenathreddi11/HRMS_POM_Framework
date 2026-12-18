@@ -4,6 +4,9 @@ on:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
+    //schedule
+    schedule:
+    - cron: 'H 19 * * *' #Runs everyday at 7PM
 jobs:
   test:
     timeout-minutes: 60
